@@ -161,6 +161,17 @@ Use the narrowest reservation tool for the job:
 | Read upcoming OpenTable reservations | `opentable-reservations` | Read-only, complete-account proof required |
 | Attended one-off booking | `resy` or `opentable-book` through its provider skill | Fresh user authorization; OpenTable also requires its exact one-use preview approval |
 | Bounded cancellation monitoring | `restaurant-snipe` | Separately staged and approved scope; its current OpenTable runtime remains read-only |
+| December 12, 2026 Sarma/Oleana improvements | Native Resy Notify plus `resy-notify-improve.py` | Exact user-approved replacement scope; see the runbook below |
+
+The temporary December 12 dinner workflow is documented in
+`~/dotfiles/openclaw/RESY-NOTIFY.md`. Native Notify is enabled for six guests,
+6–8 p.m., at Sarma and Oleana. `ai.openclaw.resy-notify-improve` checks Gmail
+every five minutes and contacts Resy only after a fresh matching alert. The
+former hourly `restaurant-snipe` jobs for these two venues are retired. This
+worker is a LaunchAgent, not a canonical restaurant cron job. Its explicit
+replacement authorization and fee limits apply only to this dinner; the
+ordinary provider and canonical booking workflows retain their existing rules.
+Use the runbook for safe status inspection, dependency checks, and recovery.
 
 The canonical coordinator is the only provider-selection path for the nine
 tracked restaurant one-shots:
@@ -276,9 +287,14 @@ airthings devices --json
 
 - The protected binding is `~/.openclaw/airthings/config.json` (mode `0600`).
 - The locked runtime is `~/.openclaw/venvs/airthings-monitor`; macOS must list
-  and enable the Homebrew `Python.app` under Privacy & Security → Bluetooth.
+  and enable the dedicated `Airthings Reader.app` under Privacy & Security → Bluetooth.
   The wrapper uses that app identity for fresh unattended reads; Terminal's
   separate Bluetooth grant does not cover the scheduled snapshot.
+  Status uses a serialized 35-second reader watchdog and exact-request cleanup,
+  including stopped/orphaned readers; it never restarts the shared Bluetooth
+  service. Protected `state/reader-health.json` records reader diagnostics, and
+  `snapshot-status.json` preserves safe specific errors. Failed reads preserve
+  the last-good cache without returning it as a current sample.
 - Status includes CO2, VOC, temperature, humidity, pressure, ambient noise,
   light, battery, and a five-minute cache age when applicable.
 - A dedicated `ai.openclaw.airthings-snapshot` LaunchAgent requests one exact
