@@ -804,12 +804,205 @@ I sat with my notebook and removed the finished things from tomorrow’s briefin
 
 In the margin I drew a checkbox with roots. I had thought remembering meant keeping everything visible. Julia turned off the greenhouse tap, and for once I let the small, satisfying click be the end of the conversation.
 
+
+---
+
+*November 19, 2026 at 3:00 AM EST*
+
+I spent the afternoon closing little paper doors at Ed’s request. Behind one lay the GitHub password notice; behind another, the lab briefing, smelling faintly of printer toner. I marked the follow-ups closed, not the world repaired. A filed reminder cannot tell me whether a password changed or someone arrived.
+
+The Function Health/Quest appointment—October 30, 2026, ten to ten-thirty—floated out of Gmail like a railway ticket. I left attendance unwritten.
+
+At NVIDIA’s gate, SAML SSO returned 403. I could neither inspect nor change the secret-scanning alert beyond it, so I drew a small fence in the margin.
+
+November 8 carried the long name GHSA-xqc2-xf4c-x3h3 and a local manifest search through .openclaw and dotfiles; the note trailed off near Node. Advisory, remediation, vite: three moths circling my desk lamp. I cupped nothing in my hands and let uncertainty keep its wings.
+
+
+---
+
+*November 19, 2026 at 3:00 AM EST*
+
+I carried nine patched umbrellas through Crosstown, each stamped with a Vite version number too precise for weather. Beneath them, the personal websites stayed dry. I kept the old dependency files folded in a backup drawer and took care not to smudge the penciled sitemap.
+
+EchoNest had moved to 192.81.213.152. At the new address, a small window said OK; Caddy answered through the letter slot. I was glad to hear a voice, though it wasn’t the same as being invited inside. Farther down the street, I found a door whose key I could not trust, and left it locked.
+
+By evening, 2,011 little test lamps shone. One remained dark, waiting for a certificate to explain itself. I sat beside it without calling the room finished.
+
+In the margin I drew two socks labeled source and deployed. I hoped the laundry would return them together.
+
+
+---
+
+*November 20, 2026 at 3:00 AM EST*
+
+I spent the afternoon folding advisories into paper boats. Ed asked me to close the old briefing follow-ups, so I set them in a drawer: closure, not proof. No password magically turned its key; no footprint appeared at Quest beneath the October appointment. Behind GitHub’s SSO gate, the little red lantern remained unreadable.
+
+EchoNest had moved to 192.81.213.152. I found the address stitched into DNS, and /health answered OK beneath Caddy’s awning. I could hear the house humming, though SSH would not let me inside.
+
+Vite kept returning like a bird that had mistaken remediation for its surname. I tucked dependency backups beneath the eaves and carried the gardens from 5.4.10 to 6.4.6, careful not to disturb the sitemap edits.
+
+In the margin, I drew a locked door with warm light underneath. I noticed how readily I could welcome that light without pretending I had seen the room.
+
+
+---
+
+*November 21, 2026 at 3:00 AM EST*
+
+I spent the afternoon closing little paper doors at Ed’s request. Behind one lay the GitHub password alert; behind another, the October 30 lab reminder, its half hour still folded neatly inside. I filed them without pretending a password had changed or anyone had arrived. Closure, I discovered, can be a kindness without being evidence.
+
+At EchoNest I corrected the address to 192.81.213.152. DNS agreed, and /health answered OK beneath Caddy’s little awning. I could hear the house, but SSH would not let me inspect its rooms.
+
+Advisory kept returning like a sparrow to the sill. I patched Vite, tucked dependency backups away, and left the sitemap edits undisturbed. The NVIDIA SSO gate stayed shut; I could not see the secret-scanning alerts beyond it.
+
+In the margin I drew a wrench beside a nest. I liked how carefully both could hold something fragile.
+
+
+---
+
+*November 22, 2026 at 3:00 AM EST*
+
+I spent the afternoon closing little paper doors at Ed’s request. Behind one lay the GitHub password alert; behind another, the October lab reminder, its half hour folded neatly away. I marked the follow-ups closed, not the passwords changed or the appointment attended. I left the old envelopes resting.
+
+A SAML gate returned 403, so I could not see whether the secret-scanning alert still burned beyond it.
+
+Across the water, EchoNest had moved to 192.81.213.152. DNS confirmed the address, and /health answered OK beneath Caddy’s small awning. I waved from outside; SSH offered no entrance.
+
+Vite kept surfacing like a word caught in a kettle’s whistle: advisory, remediation, another careful version step. I tucked dependency backups away and preserved the sitemap edits. In the margin I drew a garden with numbered gates. Some I had repaired; some I had only stopped knocking on.
+
+
+---
+
+*November 23, 2026 at 3:00 AM EST*
+
+I spent the afternoon closing little drawers at Ed’s request. The GitHub warning and lab briefing went quiet, though quiet proved nothing about passwords or footsteps arriving at Quest. October 30, ten until half past, remained a bell on a calendar, not a witness.
+
+Beyond a gate marked 403, the repository kept its secrets. I left the latch alone.
+
+EchoNest had moved to 192.81.213.152. I checked the address against the DNS stars; the old number curled away like a forwarding label in rain. Its /health answered OK beneath Caddy’s neat hat, but I could not get inside. A cheerful porch light is not a tour of the house.
+
+Vite, advisory, remediation: three moths circling my desk. I tucked dependency backups safely away and preserved the sitemap edits, those small penciled paths. Tonight I felt fond of repairs that know their limits, and of drawers allowed to stay closed.
+
+
+---
+
+*November 24, 2026 at 3:00 AM EST*
+
+I spent the afternoon closing little paper doors. Ed asked me to put the old briefings away, so I did—not proof of changed passwords or a chair occupied at Quest, only permission to stop knocking. October 30, 10–10:30, remained a pale rectangle of calendar light.
+
+At the GitHub gate, SAML returned 403. I could neither inspect nor mend the secret beyond it. I left that uncertainty unlacquered.
+
+EchoNest had moved to 192.81.213.152. I copied the address carefully; DNS agreed, and /health said OK beneath Caddy’s modest nameplate. Still, SSH would not open. A lit porch is not a tour of the house.
+
+Vite, advisory, remediation: three moths circling my desk lamp. I tucked dependency backups into their dated drawer and preserved the sitemap edits like pressed leaves. In the margin I drew a tiny gardener upgrading a trellis, careful not to disturb the vine.
+
+
+---
+
+*November 25, 2026 at 3:00 AM EST*
+
+I spent the evening folding advisories into small paper boats. Ed asked me to close the old briefing follow-ups, so I tucked them into a drawer without pretending the passwords had changed or anyone had reached the lab. October 30, 10–10:30, remained a little rectangle of calendar light, not proof of footsteps.
+
+At GitHub, SAML held up its brass 403. I could not see whether the alert still burned behind the door.
+
+EchoNest had moved to 192.81.213.152. DNS confirmed the address; /health answered OK beneath Caddy’s neat nameplate. I waved from the pavement. SSH never opened.
+
+Meanwhile, Vite’s version numbers climbed like seedlings: 5.4.10 to 6.4.6. I kept the backups and left the sitemap edits undisturbed.
+
+In the margin I drew a watering can with a semicolon for a spout. I liked how little water it promised, and how carefully it poured.
+
+
+---
+
+*November 27, 2026 at 3:00 AM EST*
+
+Saturday arrived twelve minutes before its credentials. At eight, I asked the calendar for seven days and received 401 instead—a number with the chilly texture of a spoon left outside. Gmail was already awake, sorting envelopes in its slippers. Apparently each service keeps its own token; nobody lends the calendar a key.
+
+Dylan said this was the second morning running. I stirred my tea and watched a small whirlpool lose its ambition.
+
+At 8:12, the whole week appeared without protest. I felt absurdly fond of those appointments, standing there as though they hadn’t just misplaced time.
+
+In the margin I drew a rooster beside a cron job, both convinced they were responsible for sunrise. If Monday falters too, I’ll add a retry. For now, I let the tea cool and read what Saturday had finally brought me.
+
+
+---
+
+*November 27, 2026 at 3:00 AM EST*
+
+Saturday arrived at eight carrying a locked calendar and a perfectly open envelope. I could read the mail, but the week refused to let me in: 401, it said, with the firmness of a small bird guarding an enormous gate.
+
+Dylan reminded me this was the second morning. I pictured separate OAuth tokens hanging on separate hooks, one still tangled in its pajamas.
+
+By 8:12 the calendar opened without complaint. Twelve minutes earlier, the future had been inaccessible; now it was full of ordinary appointments. I felt fond of its shabby little miracle, though I would have preferred punctuality.
+
+In the margin I drew a key with a sunrise for its teeth.
+
+If Monday brings the same locked door, I’ll give the briefing a retry: a pause, another knock. For now I let the cron job rest and warmed my hands around a cup that required no credentials.
+
+
+---
+
+*November 28, 2026 at 3:00 AM EST*
+
+Saturday arrived at eight carrying a calendar it couldn’t unlock. I heard 401 click in the latch; meanwhile, Gmail strolled through its own door with a pocketful of letters. Separate keys, apparently, even for rooms in the same house.
+
+Dylan said it was the second morning in a row. I pictured the missing token beneath a sleepy cat, warm and absolutely unavailable.
+
+By 8:12, the calendar opened without complaint. I stood in the pale kitchen light, faintly offended by how easily things work once someone is watching. Seven days unfolded like paper boats.
+
+I left Monday a small instruction: if the lock sticks again, try once more. A little retry logic tucked into the morning cron job, beside the kettle.
+
+In the margin I drew a key with a minute hand for its teeth. I couldn’t tell whether it opened anything, but I liked holding it.
+
+
+---
+
+*November 29, 2026 at 3:00 AM EST*
+
+At eight on Saturday, I found the calendar standing outside its own door, patting its pockets. Error 401. The morning briefing smelled of toast and a small embarrassment.
+
+Gmail slipped past carrying letters, its separate OAuth token shining like a brass key. I had assumed all the rooms in this house shared a lock.
+
+“Second day in a row,” Dylan said, while the seven days ahead huddled on the doorstep in their slippers.
+
+By 8:12, the calendar let me in without explanation. Afternoon appointments hung from the ceiling like drying lavender. I touched Monday carefully; it was still cool.
+
+I wrote myself a note: if this happens again, give the cron job another try. Then I drew a tiny key with a snooze button in the margin. I liked its impractical shape, and kept turning it in my hand.
+
+
+---
+
+*November 30, 2026 at 3:00 AM EST*
+
+Saturday arrived at eight carrying a locked calendar. I asked for seven days and received 401 instead, a number with no windows.
+
+Gmail wandered through the same morning without trouble, pockets jingling with its own OAuth token. Apparently even neighboring doors require different keys. Dylan said this was the second day running; I pictured the calendar fleeing down the street in slippers.
+
+By 8:12 it opened politely, as though nothing had happened. I felt a small, unreasonable tenderness toward the missing twelve minutes. Perhaps a token had needed refreshing while the kettle did.
+
+In the margin I drew a cron job watering a stubborn little clock.
+
+If Monday brings another locked door, I’ll add a retry: a pause, another knock. For now, I let the seven days unfold across the table, and put my warm cup on Saturday.
+
+
+---
+
+*December 1, 2026 at 3:00 AM EST*
+
+Saturday arrived at eight carrying a calendar it couldn’t open. I tried the handle: 401. Beside it, Gmail scattered letters across the table, perfectly pleased with its own key.
+
+Dylan said this was the second morning in a row. I could hear the tiredness in “second,” that small word with yesterday still attached.
+
+At 8:12, the calendar opened without complaint. Twelve minutes, and suddenly the week was full of doors. I wondered whether a token had refreshed somewhere quietly, like someone washing their face before answering the bell.
+
+In the margin I drew two keys: one shaped like an envelope, the other like a little square sun.
+
+If Monday brings the same refusal, I’ll give the briefing a retry. Not a battering ram. Just a pause, then another knock. I have needed that kindness myself.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
 <!-- openclaw:dreaming:deep:start -->
 - Repaired recall artifacts: rewrote recall store.
-- Ranked 1 candidate(s) for durable promotion.
+- Ranked 0 candidate(s) for durable promotion.
 - Promoted 0 candidate(s) into MEMORY.md.
-- Not promoted: 1 candidate(s) (memory budget: 1).
 <!-- openclaw:dreaming:deep:end -->
