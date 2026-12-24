@@ -27,6 +27,8 @@ each requested input separately. The 2026-12-24 Mini check confirmed screen
 and front-window capture, unchanged Chrome focus and helper-window cleanup.
 It did not exercise clicks or typing.
 
+Terminal control helpers must use a `peekaboo-` prefix plus exactly eight lowercase letters/digits/underscores and `.command`; `window.js` deliberately rejects other titles. Preserve that guard rather than broadening it. A verified foreground Netflix fullscreen player responded to `peekaboo press space --app Firefox`; confirm the Play triangle afterward, since click receipts alone did not prove a pause.
+
 Local Peekaboo works independently of PinchTab, Windows desktop compute,
 the Gateway's `computer` provider and its optional VNC viewer. Leave
 `desktop.host.enabled` off unless the Control UI viewer is requested.
